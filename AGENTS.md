@@ -108,7 +108,7 @@ uv run mypy . --check-untyped-defs
 
 ## Documentation
 
-Documentation lives under `docs/` and is built with Sphinx (see `.readthedocs.yaml` and `docs/conf.py`). Update relevant command documentation (`docs/inspect/`, `docs/public-offer/`, `docs/private-offer/`) whenever adding or modifying CLI parameters or configuration schema.
+Documentation lives under `docs/` and uses the [Sphinx Stack](https://documentation.ubuntu.com/sphinx-stack/latest/) (see `docs/.readthedocs.yaml` and `docs/conf.py`). Build and check it from `docs/` with `make run`, `make html`, `make spelling`, `make woke`, `make vale`, and `make linkcheck`. Update relevant command documentation (`docs/inspect/`, `docs/public-offer/`, `docs/private-offer/`) whenever adding or modifying CLI parameters or configuration schema.
 
 ## Safety and AWS Operations
 
